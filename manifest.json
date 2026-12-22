@@ -1,0 +1,37 @@
+{
+  "id": "/granthub/",
+  "name": "Grant Hub",
+  "short_name": "Grant Hub",
+  "description": "Grant Hub by Marvel Corp - find federal grants for your small business from Grants.gov, see which rules you meet and which need your answer, and keep every deadline, task, budget and paper in one place. No odds, no fees, no guesses. Data stays on your phone.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f0e1",
+  "theme_color": "#1f4f2c",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
